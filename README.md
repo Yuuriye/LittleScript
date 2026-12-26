@@ -1,3 +1,3 @@
-JUST SOME BORING SCRIPTS.
+JUST SOME SCRIPTS.
 
 lol some of them are funny.
